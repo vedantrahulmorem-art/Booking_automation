@@ -273,11 +273,11 @@ If you're interested in AI Agents, Computer Vision, Automation Engineering, or I
 
 **Vedant Rahul More**
 
-📧 Email: *[your-email@example.com](mailto:your-email@example.com)*
+📧 Email: vedantrahulmorem@gmail.com
 
-💼 LinkedIn: *your-linkedin-profile*
+💼 LinkedIn: VEDANT MORE
 
-🐙 GitHub: *your-github-profile*
+🐙 GitHub: vedantrahulmorem-art
 
 ---
 
